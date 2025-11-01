@@ -1,0 +1,35 @@
+{
+  "name": "crowdfunding-dapp",
+  "version": "1.0.0",
+  "description": "Decentralized Crowdfunding Platform with Reward Tokens",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "verify": "hardhat run scripts/verifyClear.js --network sepolia",
+    "setup": "hardhat run scripts/checkSetup.js --network sepolia",
+    "create-campaign": "node createActiveCampaign.js",
+    "check": "node checkTotal.js",
+    "faucet": "echo 'Get free Sepolia ETH from: https://sepoliafaucet.com or https://faucets.chain.link/sepolia'",
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "ethereum",
+    "crowdfunding",
+    "blockchain",
+    "dapp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@nomiclabs/hardhat-etherscan": "^3.1.8",
+    "dotenv": "^17.2.3",
+    "fs-extra": "^11.3.2",
+    "hardhat": "^2.19.4"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1"
+  }
+}

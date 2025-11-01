@@ -1,0 +1,10 @@
+{
+  "31337": {
+    "crowdfunding": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "rewardToken": "0xa16E02E87b7454126E5E10d957A927A7F5B5d2be"
+  },
+  "11155111": {
+    "crowdfunding": "0xCfbB0e9931e2c2881b4CB66af991CB4e9a8Abd21",
+    "rewardToken": "0xBD7F99cE01f74F07D4173E692b2A51711a273fdb"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "crowdfundingAddress": "0xCfbB0e9931e2c2881b4CB66af991CB4e9a8Abd21",
+  "rewardTokenAddress": "0xBD7F99cE01f74F07D4173E692b2A51711a273fdb",
+  "deployer": "0x6cB84D821a4954EAA32d5Fa0617b18Daee871C03",
+  "timestamp": "2025-10-23T18:25:39.080Z",
+  "transactionHash": "0xaa788173e7de3cd7d92a2eb071a643fb99f84edb4ca90270556c4a2f5ab713c6"
+}
